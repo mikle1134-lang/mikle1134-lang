@@ -1,4 +1,4 @@
-### Hi, I'm Sungjin 👋
+### Hi, I'm Heejoo 👋
 2nd-year Intelligent Mechatronics Engineering student at Sejong University.
 
 **Featured: [I bat you](https://github.com/mikle1134-lang/I-bat-you)** — a native Swift 6 macOS menu bar app for Apple Silicon. It shows live system watts and battery temperature, ranks which apps use energy, and compares two apps' battery drain over several days (A/B).
